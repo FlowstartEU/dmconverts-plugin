@@ -1,0 +1,10 @@
+{
+  "name": "dmconverts",
+  "version": "1.0.0",
+  "description": "Work with your dmconverts Instagram comment-to-DM campaigns from Claude. Connects to the dmconverts server and adds skills for campaign reports and for setting up new campaigns safely.",
+  "author": { "name": "Flowstart Kft.", "email": "info@flowstart.eu", "url": "https://dmconverts.com" },
+  "homepage": "https://dmconverts.com/docs/mcp",
+  "repository": "https://github.com/FlowstartEU/dmconverts-plugin",
+  "license": "MIT",
+  "keywords": ["instagram", "dm", "marketing", "ecommerce", "campaigns"]
+}

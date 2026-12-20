@@ -1,0 +1,40 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "dmconverts",
+  "version": "1.0.0",
+  "description": "Work with your dmconverts Instagram comment-to-DM campaigns from ChatGPT.",
+  "author": { "name": "Flowstart Kft.", "email": "info@flowstart.eu", "url": "https://dmconverts.com" },
+  "homepage": "https://dmconverts.com/docs/mcp",
+  "repository": "https://github.com/FlowstartEU/dmconverts-plugin",
+  "license": "MIT",
+  "keywords": ["instagram", "dm", "marketing", "ecommerce", "campaigns"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "dmconverts",
+        "shortDescription": "Instagram DM campaign results",
+        "longDescription": "dmconverts runs Instagram comment-to-DM campaigns for online shops. When someone comments a keyword on a post or reel, dmconverts sends them a direct message with a link or a discount code.\n\nWith dmconverts in ChatGPT you can ask how your campaigns performed, see the funnel from comments to clicks and orders for each campaign and post, check usage against your plan limits, and get aggregate contact counts. You can also create campaign drafts, edit campaigns, and activate or pause them. ChatGPT asks before it changes anything.\n\ndmconverts never returns comment text, DM text or data about individual commenters. You sign in with your dmconverts account and choose read-only or read-and-write access. You need a dmconverts account with a connected Instagram professional account.",
+        "developerName": "Flowstart Kft.",
+        "category": "Business & Operations",
+        "capabilities": ["Read campaign results", "Create campaign drafts", "Activate or pause campaigns"],
+        "websiteURL": "https://dmconverts.com",
+        "supportURL": "https://dmconverts.com/contact",
+        "privacyPolicyURL": "https://dmconverts.com/privacy",
+        "termsOfServiceURL": "https://dmconverts.com/terms",
+        "defaultPrompt": [
+          "How did my Instagram DM campaigns do this month?",
+          "Which campaigns are active right now?",
+          "Draft a campaign for comments that say COFFEE"
+        ],
+        "brandColor": "#8E51FF",
+        "brandColorDark": "#7F22FE",
+        "logo": "./assets/logo.png"
+      },
+      "onboardingSkill": "./skills/get-started/SKILL.md",
+      "publication": {
+        "countries": [],
+        "release_notes": "First release."
+      }
+    }
+  }
+}

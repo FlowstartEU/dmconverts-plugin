@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dmconverts": {
+      "type": "http",
+      "url": "https://dmconverts.com/api/mcp"
+    }
+  }
+}

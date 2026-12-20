@@ -1,0 +1,11 @@
+{
+  "name": "dmconverts-plugin",
+  "owner": { "name": "Flowstart Kft.", "email": "info@flowstart.eu" },
+  "plugins": [
+    {
+      "name": "dmconverts",
+      "source": "./",
+      "description": "Work with your dmconverts Instagram comment-to-DM campaigns from Claude."
+    }
+  ]
+}
