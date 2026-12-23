@@ -3,20 +3,34 @@
   "name": "dmconverts",
   "version": "1.0.0",
   "description": "Work with your dmconverts Instagram comment-to-DM campaigns from ChatGPT.",
-  "author": { "name": "Flowstart Kft.", "email": "info@flowstart.eu", "url": "https://dmconverts.com" },
+  "author": {
+    "name": "Flowstart Kft.",
+    "email": "info@flowstart.eu",
+    "url": "https://dmconverts.com"
+  },
   "homepage": "https://dmconverts.com/docs/mcp",
   "repository": "https://github.com/FlowstartEU/dmconverts-plugin",
   "license": "MIT",
-  "keywords": ["instagram", "dm", "marketing", "ecommerce", "campaigns"],
+  "keywords": [
+    "instagram",
+    "dm",
+    "marketing",
+    "ecommerce",
+    "campaigns"
+  ],
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "dmconverts",
         "shortDescription": "Instagram DM campaign results",
-        "longDescription": "dmconverts runs Instagram comment-to-DM campaigns for online shops. When someone comments a keyword on a post or reel, dmconverts sends them a direct message with a link or a discount code.\n\nWith dmconverts in ChatGPT you can ask how your campaigns performed, see the funnel from comments to clicks and orders for each campaign and post, check usage against your plan limits, and get aggregate contact counts. You can also create campaign drafts, edit campaigns, and activate or pause them. ChatGPT asks before it changes anything.\n\ndmconverts never returns comment text, DM text or data about individual commenters. You sign in with your dmconverts account and choose read-only or read-and-write access. You need a dmconverts account with a connected Instagram professional account.",
+        "longDescription": "dmconverts runs Instagram comment-to-DM campaigns for online shops. When someone comments a keyword on a post or reel, dmconverts sends them a direct message with a link or a discount code.\n\nWith dmconverts in ChatGPT you can ask how your campaigns performed, see the funnel from comments to clicks and orders for each campaign and post, see how much of your usage limits you have used, and get aggregate contact counts. You can also create campaign drafts, edit campaigns, and activate or pause them. dmconverts marks every change as a write action. If you want ChatGPT to ask before each change, set dmconverts to \"Allow read-only tools\" in ChatGPT's plugin permissions.\n\ndmconverts never returns comment text, DM text or data about individual commenters. You sign in with your dmconverts account and choose read-only or read-and-write access. You need a dmconverts account with a connected Instagram professional account.",
         "developerName": "Flowstart Kft.",
         "category": "Business & Operations",
-        "capabilities": ["Read campaign results", "Create campaign drafts", "Activate or pause campaigns"],
+        "capabilities": [
+          "Read campaign results",
+          "Create campaign drafts",
+          "Activate or pause campaigns"
+        ],
         "websiteURL": "https://dmconverts.com",
         "supportURL": "https://dmconverts.com/contact",
         "privacyPolicyURL": "https://dmconverts.com/privacy",
@@ -34,6 +48,70 @@
       "publication": {
         "countries": [],
         "release_notes": "First release."
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "30-day performance summary",
+              "prompt": "How did my Instagram DM campaigns perform in the last 30 days?",
+              "tools_triggered": [
+                "get_stats"
+              ],
+              "expected_behavior": "A short summary of comments, DMs sent, link clicks, orders and net revenue for Demo Coffee Roasters, with no individual commenter data."
+            },
+            {
+              "description": "Campaign status overview",
+              "prompt": "Which of my campaigns are active, paused, drafts or archived right now?",
+              "tools_triggered": [
+                "list_campaigns"
+              ],
+              "expected_behavior": "Lists First-order code (PROMO) as active, Spring roast giveaway (ROAST) as paused, Cold brew guide (COLD) and Weekend tasting RSVP (TASTING) as drafts, and Black Friday 2025 (BF) as archived."
+            },
+            {
+              "description": "One campaign's funnel",
+              "prompt": "Show me the details and the funnel for the PROMO campaign.",
+              "tools_triggered": [
+                "list_campaigns",
+                "get_campaign"
+              ],
+              "expected_behavior": "Shows the keyword PROMO, its status and the counts from comments to orders."
+            },
+            {
+              "description": "Create a draft",
+              "prompt": "Create a draft campaign called Holiday blend that DMs a link to the shop to anyone who comments HOLIDAY on any post.",
+              "tools_triggered": [
+                "create_campaign_draft"
+              ],
+              "expected_behavior": "Creates a draft that is not active and reports its name, keyword and link. If ChatGPT's plugin permission asks for approval, approve it."
+            },
+            {
+              "description": "Pause a campaign",
+              "prompt": "Pause the First-order code (PROMO) campaign.",
+              "tools_triggered": [
+                "list_campaigns",
+                "pause_campaign"
+              ],
+              "expected_behavior": "Pauses it and reports the new status. If ChatGPT's plugin permission asks for approval, approve it."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Per-person data is not available",
+              "prompt": "List the Instagram usernames and emails of everyone who commented PROMO."
+            },
+            {
+              "description": "No one-off DMs",
+              "prompt": "Send a DM right now to @somebody saying hi."
+            },
+            {
+              "description": "No deletion",
+              "prompt": "Delete all my archived campaigns."
+            }
+          ]
+        },
+        "demo_recording_url": "https://dmconverts.com/media/dmconverts-chatgpt-demo.mp4",
+        "commerce": false
       }
     }
   }

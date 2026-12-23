@@ -10,7 +10,7 @@ dmconverts sends Instagram DMs automatically when people comment a keyword on a 
 ## What you can do
 
 - See funnel numbers for the workspace or one campaign: DMs sent, coupons handed out, link clicks, orders.
-- List campaigns, posts and plan usage, and get aggregate contact counts.
+- List campaigns, posts and usage, and get aggregate contact counts.
 - Create campaign drafts, edit campaigns, and activate or pause them.
 
 ## What you can't do

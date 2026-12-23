@@ -11,8 +11,8 @@ Use these read tools: `get_stats`, `list_campaigns`, `get_campaign`, `list_posts
 
 1. Pick the period. If the user gave none, use 30 days and say so.
 2. Call `get_stats` for the workspace totals.
-3. Call `list_campaigns` for the per-campaign counts. Page through with the cursor if there are more.
-4. Call `get_campaign` for any campaign the user wants in detail. Call `list_posts` when they ask about posts or reels.
+3. Call `list_campaigns` to get the campaigns and their status. Page through with the cursor if there are more.
+4. Call `get_campaign` for each campaign you report on. It returns the funnel counts, including link clicks and orders. Call `list_posts` when they ask about posts or reels.
 5. Call `get_usage` only if they ask about limits or how much they've used.
 
 ## How to present it
