@@ -42,7 +42,8 @@
         ],
         "brandColor": "#8E51FF",
         "brandColorDark": "#7F22FE",
-        "logo": "./assets/logo.png"
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/logo.png"
       },
       "onboardingSkill": "./skills/get-started/SKILL.md",
       "publication": {
