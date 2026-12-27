@@ -11,7 +11,7 @@
             "authorizationUrl": "https://dmconverts.com/oauth/authorize",
             "tokenUrl": "https://dmconverts.com/api/oauth/token",
             "client": { "mode": "cimd" },
-            "defaultScopes": ["read", "write"]
+            "baseScopes": ["read", "write"]
           }
         }
       }
