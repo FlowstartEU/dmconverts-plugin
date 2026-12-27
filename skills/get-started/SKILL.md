@@ -1,6 +1,6 @@
 ---
 name: get-started
-description: Explains what the dmconverts connector can and can't do, how sign-in and access levels work, and how to disconnect. Use when someone is new to dmconverts in Claude or asks what it can do.
+description: Explains what the dmconverts connector can and can't do, how sign-in and access levels work, and how to disconnect. Use when someone is new to dmconverts or asks what it can do.
 ---
 
 # Get started with dmconverts
@@ -30,7 +30,7 @@ The user needs a dmconverts account with a connected Instagram professional acco
 
 ## Disconnect
 
-Remove the dmconverts connector in Claude's connector settings, or revoke access in the dmconverts app.
+Disconnect dmconverts in your AI app's plugin or connector settings, or revoke access in the dmconverts app.
 
 ## Where to start
 
